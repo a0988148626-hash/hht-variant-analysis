@@ -1,0 +1,5 @@
+﻿gene,chrom,start,end,strand,host_tad,tad_size_kb,dist_tss_to_left_boundary_kb,dist_tss_to_right_boundary_kb,gene_spans_boundary,compartment,pc1_gene_mean,pc1_window_frac_positive,loops_in_window,n_loops_anchor_on_gene
+ENG,chr9,127815016,127854658,-,"chr9:127,425,000-128,125,000",700.0,429.658,270.342,False,A (PC1>0),0.7026,1.0,20,1
+ACVRL1,chr12,51907504,51923361,+,"chr12:51,350,000-52,100,000",750.0,557.504,192.496,False,A (PC1>0),0.9977,1.0,23,1
+SMAD4,chr18,51030213,51085042,+,"chr18:50,775,000-51,100,000",325.0,255.213,69.787,False,B (PC1<0),-0.0312,0.091,6,5
+GDF2,chr10,47322454,47327588,-,"chr10:44,900,000-48,675,000",3775.0,2427.588,1347.412,False,B (PC1<0),-0.1781,0.095,2,0

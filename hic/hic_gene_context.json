@@ -1,0 +1,147 @@
+{
+ "ENG": {
+  "gene": "ENG",
+  "chrom": "chr9",
+  "start": 127815016,
+  "end": 127854658,
+  "strand": "-",
+  "tss": 127854658,
+  "host_tad": "chr9:127,425,000-128,125,000",
+  "tad_size_kb": 700.0,
+  "dist_tss_to_left_boundary_kb": 429.658,
+  "dist_tss_to_right_boundary_kb": 270.342,
+  "gene_spans_boundary": false,
+  "tads_in_window": [
+   "126,825,000-127,425,000",
+   "127,425,000-128,125,000",
+   "128,125,000-129,100,000"
+  ],
+  "pc1_gene_mean": 0.7026,
+  "pc1_gene_bins": [
+   [
+    127800000,
+    127850000,
+    0.693
+   ],
+   [
+    127850000,
+    127900000,
+    0.7122
+   ]
+  ],
+  "compartment": "A (PC1>0)",
+  "pc1_window_frac_positive": 1.0,
+  "loops_enclosing_gene": [
+   "127,780,000-127,790,000 <-> 127,920,000-127,930,000"
+  ],
+  "loops_with_anchor_on_gene": [
+   "127,780,000-127,790,000 <-> 127,920,000-127,930,000 (n=38.0)"
+  ],
+  "loops_in_window": 20
+ },
+ "ACVRL1": {
+  "gene": "ACVRL1",
+  "chrom": "chr12",
+  "start": 51907504,
+  "end": 51923361,
+  "strand": "+",
+  "tss": 51907504,
+  "host_tad": "chr12:51,350,000-52,100,000",
+  "tad_size_kb": 750.0,
+  "dist_tss_to_left_boundary_kb": 557.504,
+  "dist_tss_to_right_boundary_kb": 192.496,
+  "gene_spans_boundary": false,
+  "tads_in_window": [
+   "51,350,000-52,100,000",
+   "52,100,000-53,000,000"
+  ],
+  "pc1_gene_mean": 0.9977,
+  "pc1_gene_bins": [
+   [
+    51900000,
+    51950000,
+    0.9977
+   ]
+  ],
+  "compartment": "A (PC1>0)",
+  "pc1_window_frac_positive": 1.0,
+  "loops_enclosing_gene": [
+   "51,890,000-51,900,000 <-> 51,970,000-51,980,000"
+  ],
+  "loops_with_anchor_on_gene": [
+   "51,890,000-51,900,000 <-> 51,970,000-51,980,000 (n=74.0)"
+  ],
+  "loops_in_window": 23
+ },
+ "SMAD4": {
+  "gene": "SMAD4",
+  "chrom": "chr18",
+  "start": 51030213,
+  "end": 51085042,
+  "strand": "+",
+  "tss": 51030213,
+  "host_tad": "chr18:50,775,000-51,100,000",
+  "tad_size_kb": 325.0,
+  "dist_tss_to_left_boundary_kb": 255.213,
+  "dist_tss_to_right_boundary_kb": 69.787,
+  "gene_spans_boundary": false,
+  "tads_in_window": [
+   "49,875,000-50,775,000",
+   "50,775,000-51,100,000",
+   "51,100,000-54,100,000"
+  ],
+  "pc1_gene_mean": -0.0312,
+  "pc1_gene_bins": [
+   [
+    51000000,
+    51050000,
+    0.0399
+   ],
+   [
+    51050000,
+    51100000,
+    -0.1024
+   ]
+  ],
+  "compartment": "B (PC1<0)",
+  "pc1_window_frac_positive": 0.091,
+  "loops_enclosing_gene": [],
+  "loops_with_anchor_on_gene": [
+   "51,100,000-51,110,000 <-> 51,350,000-51,360,000 (n=12.0)",
+   "51,100,000-51,110,000 <-> 51,390,000-51,400,000 (n=11.0)",
+   "51,100,000-51,110,000 <-> 51,640,000-51,650,000 (n=7.0)",
+   "51,090,000-51,100,000 <-> 52,670,000-52,680,000 (n=7.0)",
+   "51,100,000-51,110,000 <-> 53,720,000-53,730,000 (n=2.0)"
+  ],
+  "loops_in_window": 6
+ },
+ "GDF2": {
+  "gene": "GDF2",
+  "chrom": "chr10",
+  "start": 47322454,
+  "end": 47327588,
+  "strand": "-",
+  "tss": 47327588,
+  "host_tad": "chr10:44,900,000-48,675,000",
+  "tad_size_kb": 3775.0,
+  "dist_tss_to_left_boundary_kb": 2427.588,
+  "dist_tss_to_right_boundary_kb": 1347.412,
+  "gene_spans_boundary": false,
+  "tads_in_window": [
+   "44,900,000-48,675,000"
+  ],
+  "pc1_gene_mean": -0.1781,
+  "pc1_gene_bins": [
+   [
+    47300000,
+    47350000,
+    -0.1781
+   ]
+  ],
+  "compartment": "B (PC1<0)",
+  "pc1_window_frac_positive": 0.095,
+  "loops_enclosing_gene": [],
+  "loops_with_anchor_on_gene": [],
+  "loops_in_window": 2
+ }
+}

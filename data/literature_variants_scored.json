@@ -1,0 +1,34 @@
+[
+ {
+  "gene": "ACVRL1",
+  "variant_id": "12-51916194-C-G",
+  "pos": 403,
+  "ref": "L",
+  "alt": "V",
+  "hgvs": "NM_000020.3:c.1207C>G",
+  "source": "Beijing TongRen family F20, Mol Genet Genomic Med 2019, PMID 31400083 (reported as novel VUS)",
+  "p_lof_like_v3": 0.456467045962367,
+  "p_lof_like": 0.7812791636974058,
+  "p_calibrated": 0.8166143606451656,
+  "cons_ref_frac": 1.0,
+  "alt_seen_frac": 0.0,
+  "gnomad_faf95_max": null,
+  "group": "Other"
+ },
+ {
+  "gene": "ENG",
+  "variant_id": "9-127824434-T-A",
+  "pos": 335,
+  "ref": "Q",
+  "alt": "L",
+  "hgvs": "NM_001114753.3:c.1004A>T",
+  "source": "West China Hospital, 3 unrelated families, Zhonghua Yi Xue Yi Chuan Xue Za Zhi 2013, PMID 23568730",
+  "p_lof_like_v3": 0.021863229482867768,
+  "p_lof_like": 0.012612022107898269,
+  "p_calibrated": 0.06520259422731771,
+  "cons_ref_frac": 0.664,
+  "alt_seen_frac": 0.009,
+  "gnomad_faf95_max": null,
+  "group": "Other"
+ }
+]

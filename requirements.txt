@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+requests
+python-docx
+# ESM-2 scoring only
+torch
+transformers

@@ -1,0 +1,2 @@
+﻿gene,protein_change,variant_id,clin,stars,cv,tier_c,p_v3,p_v4,cons_ref_frac,gnomad_faf95_max,note
+ACVRL1,p.L403V,12-51916194-C-G,"Not in ClinVar (literature: Zhao 2019 F20, VUS)",0,,E: external candidate (user-selected 2026-12-10),0.456,0.781,1.0,,"kinase domain, buried, fully conserved, absent from gnomAD; splice prediction negative; same-residue L403P is likely pathogenic in ClinVar"

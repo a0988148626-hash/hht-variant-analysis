@@ -1,0 +1,52 @@
+{
+ "W101C": {
+  "clinvar": "Literature only (not in ClinVar)",
+  "v3": 0.93,
+  "M3": 0.99,
+  "M4": 0.98
+ },
+ "C127F": {
+  "clinvar": "Literature only (not in ClinVar)",
+  "v3": 1.0,
+  "M3": 0.99,
+  "M4": 0.99
+ },
+ "D351G": {
+  "clinvar": "Uncertain significance",
+  "v3": 0.8,
+  "M0": 0.8,
+  "M1": 0.95,
+  "M3": 0.96,
+  "M4": 0.95
+ },
+ "D351N": {
+  "clinvar": "Literature only (not in ClinVar)",
+  "v3": 0.48,
+  "M3": 0.82,
+  "M4": 0.82
+ },
+ "D351V": {
+  "clinvar": "Pathogenic/Likely pathogenic",
+  "v3": 0.94,
+  "M3": 0.99,
+  "M4": 0.99
+ },
+ "R361C": {
+  "clinvar": "Pathogenic/Likely pathogenic",
+  "v3": 0.93,
+  "M3": 0.99,
+  "M4": 0.99
+ },
+ "R361P": {
+  "clinvar": "Literature only (not in ClinVar)",
+  "v3": 0.94,
+  "M3": 1.0,
+  "M4": 1.0
+ },
+ "W524L": {
+  "clinvar": "Literature only (not in ClinVar)",
+  "v3": 0.85,
+  "M3": 0.98,
+  "M4": 0.99
+ }
+}

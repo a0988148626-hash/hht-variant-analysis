@@ -1,0 +1,4 @@
+﻿gene,length,n_path_res,n_benign_res,domain_frac_path,domain_frac_all_residues,p_domain_vs_uniform,n_path_conf,mean_nb_path,mean_nb_conf_all,p_burial_vs_uniform,domain_frac_benign,p_domain_path_vs_benign,mean_nb_benign,n_benign_conf,p_burial_path_vs_benign
+ENG,658,63,100,0.206,0.233,0.7512,57,21.2,16.3,0.0,0.33,0.9718205583383492,15.3,81,2.969502307562257e-11
+ACVRL1,503,123,16,0.837,0.62,0.0,120,20.6,16.7,0.0,0.625,0.05062867683326608,13.6,12,2.479868486054295e-05
+SMAD4,552,19,4,0.895,0.563,0.0021,19,19.3,17.3,0.0451,0.25,0.02089215132693393,21.0,1,

@@ -1,0 +1,37 @@
+<div class="vw" id="W">
+<div class="bar"><b>HHT 錯義變異 3D：致病、衝突、良性與 VUS 預測分數（完整 2,378 筆對應）</b><br>
+<span id="gbtn"></span><button class="spin">自動旋轉：開</button><br>
+<label><input type="checkbox" data-f="P" checked> <i class="dt" style="background:#d62728"></i>致病／可能致病</label>
+<label><input type="checkbox" data-f="C" checked> <i class="dt" style="background:#ff7f0e"></i>分類衝突</label>
+<label><input type="checkbox" data-f="U" checked> <i class="dt" style="background:linear-gradient(90deg,#c6dbef,#54278f)"></i>VUS（依預測分數）</label>
+<label><input type="checkbox" data-f="B"> <i class="dt" style="background:#2ca02c"></i>良性／可能良性</label><br>
+<label>VUS 最低預測分數 <input type="range" id="thr" min="0" max="1" step="0.05" value="0" style="vertical-align:middle;width:160px"> <b id="thrv">0.00</b></label>
+<label><input type="checkbox" id="prio"> 只顯示 Aim 1 優先清單（A／B／C 組與對照）</label>
+<div id="stat" class="cap"></div></div>
+<div class="v" id="VV"></div>
+<p class="cap">分數＝模型預測「像功能喪失型致病變異」的機率（0–1），為留一基因預測值；未校準，不是 ACMG 證據，也不是診斷。VUS 顏色由淺藍（低）到深紫（高）。拖曳旋轉 360 度、滾輪縮放、滑鼠移到球上看該殘基的所有變異（括號為 Aim 1 分組：A＝VUS 預測功能喪失，B＝最不確定，C＝分類衝突，＋＝陽性對照，－＝陰性對照）。結構：AlphaFold DB v6；變異：ClinVar（gnomAD 副本，2026-10-11）；位置換算：Ensembl 轉錄本。僅供研究。</p></div>
+<script>
+(function(){const DATA=__DATA__;const D=DATA.D,V=DATA.V,cnt=DATA.cnt;
+const NM={P:"致病",C:"衝突",U:"VUS",B:"良性",O:"其他"};
+const v=$3Dmol.createViewer("VV",{backgroundColor:"white"});let gene="ENG",spin=true;const W=document.getElementById("W");
+function ramp(p){const a=[198,219,239],b=[84,39,143];return "rgb("+a.map((x,i)=>Math.round(x+(b[i]-x)*p)).join(",")+")"}
+function flags(){const f={};W.querySelectorAll("input[data-f]").forEach(c=>f[c.dataset.f]=c.checked);return f}
+function draw(){const f=flags(),thr=+document.getElementById("thr").value,prio=document.getElementById("prio").checked;
+ document.getElementById("thrv").textContent=thr.toFixed(2);
+ v.removeAllLabels();v.clear();v.addModel(D[gene],"pdb");v.setStyle({},{cartoon:{color:"#d5dce8"}});
+ let shown={P:0,C:0,U:0,B:0};const hov=[];
+ for(const [pos,arr] of Object.entries(V[gene])){
+  const vis=arr.filter(x=>f[x[1]]&&(x[1]!=="U"||x[2]>=thr)&&(!prio||x[3]!==""));
+  if(!vis.length)continue;
+  const cats=new Set(vis.map(x=>x[1]));let c=cats.has("P")?"P":cats.has("C")?"C":cats.has("U")?"U":cats.has("B")?"B":"O";
+  let col,r=1.0;if(c==="P"){col="#d62728";r=1.25}else if(c==="C")col="#ff7f0e";else if(c==="B")col="#2ca02c";else if(c==="U"){col=ramp(Math.max(...vis.filter(x=>x[1]==="U").map(x=>x[2])));r=1.1}else col="#999";
+  shown[c]=(shown[c]||0)+1;
+  v.addStyle({resi:+pos,atom:"CA"},{sphere:{radius:r,color:col}});hov.push(+pos)}
+ v.setHoverable({resi:hov,atom:"CA"},true,(a,vw)=>{if(!a.label){const t="殘基 "+a.resi+"\n"+V[gene][a.resi].map(x=>x[0]+"  "+NM[x[1]]+"  分數 "+x[2].toFixed(2)+(x[3]?"  ["+({A:"A",B:"B",C:"C",P:"＋",N:"－"})[x[3]]+"]":"")).join("\n");a.label=vw.addLabel(t,{position:a,backgroundColor:"black",fontColor:"white",fontSize:12})}},(a,vw)=>{if(a.label){vw.removeLabel(a.label);delete a.label}});
+ v.zoomTo();v.render();v.spin(spin?"y":false,0.6);
+ const c=cnt[gene];document.getElementById("stat").textContent=gene+"：ClinVar 錯義變異共 "+Object.values(c).reduce((a,b)=>a+b,0)+" 筆（致病 "+(c.P||0)+"、衝突 "+(c.C||0)+"、VUS "+(c.U||0)+"、良性 "+(c.B||0)+"）；目前畫面顯示 "+hov.length+" 個殘基。";}
+const gb=document.getElementById("gbtn");Object.keys(D).forEach(g=>{const b=document.createElement("button");b.textContent=g;b.onclick=()=>{gene=g;gb.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));draw()};if(g===gene)b.className="on";gb.appendChild(b)});
+W.querySelectorAll("input").forEach(i=>i.oninput=draw);
+const sb=W.querySelector(".spin");sb.onclick=()=>{spin=!spin;sb.textContent="自動旋轉："+(spin?"開":"關");v.spin(spin?"y":false,0.6)};
+draw();})();
+</script>

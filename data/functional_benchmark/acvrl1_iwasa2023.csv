@@ -1,0 +1,26 @@
+﻿variant,loss,note,source,v3,v4,esm_llr,esm_pct
+V32E,1,no surface expression; marked but non-zero signalling,scored in temporary copy (not in ClinVar/our data),0.878,0.972,-5.479,0.6552
+T52P,1,no surface expression,in our data (ClinVar: Likely pathogenic),0.889,0.953,-6.429,0.7082
+C90W,1,no surface expression,in our data (ClinVar: Pathogenic),0.96,0.98,-10.698,0.9039
+D176Y,0,WT-like (GS domain),in our data (ClinVar: Likely pathogenic),0.084,0.386,-1.462,0.3116
+L193P,1,no signalling,in our data (ClinVar: Conflicting classifications of pathogenicity),0.373,0.881,-6.527,0.714
+T197I,1,no signalling,in our data (ClinVar: Pathogenic/Likely pathogenic),0.333,0.756,-6.938,0.7347
+R200G,0,WT-like (GS domain),in our data (ClinVar: Pathogenic),0.289,0.674,-6.504,0.7126
+V205G,0,WT-like,scored in temporary copy (not in ClinVar/our data),0.446,0.681,-2.646,0.4463
+K229R,1,no signalling (rescued by endoglin),in our data (ClinVar: Likely pathogenic),0.347,0.663,-8.718,0.8227
+D235Y,0,WT-like; possible aberrant splice site by MaxEntScan,scored in temporary copy (not in ClinVar/our data),0.447,0.76,-5.939,0.6792
+D263G,1,no signalling (L45 loop),in our data (ClinVar: Pathogenic),0.491,0.765,-6.836,0.7303
+T265P,1,low but significant signalling,scored in temporary copy (not in ClinVar/our data),0.473,0.803,-8.837,0.828
+H280R,1,loss,in our data (ClinVar: Likely pathogenic),0.36,0.698,-8.174,0.7962
+L300P,1,absent/marked reduction,scored in temporary copy (not in ClinVar/our data),0.969,0.993,-6.839,0.7305
+H328Y,1,no signalling (HRD motif),in our data (ClinVar: Likely pathogenic),0.82,0.951,-8.038,0.7899
+D330Y,1,no signalling (HRD motif),in our data (ClinVar: Pathogenic),0.711,0.903,-12.223,0.9508
+D348E,1,no signalling (DLG motif),in our data (ClinVar: Pathogenic),0.443,0.765,-10.329,0.8907
+P424T,1,absent/marked reduction,in our data (ClinVar: Likely pathogenic),0.363,0.711,-6.323,0.7037
+P433S,1,absent/marked reduction,in our data (ClinVar: Pathogenic),0.448,0.749,-4.945,0.6228
+D437G,1,weak but significant signalling,in our data (ClinVar: Pathogenic),0.465,0.7,-5.973,0.6809
+C443R,1,absent/marked reduction,scored in temporary copy (not in ClinVar/our data),0.979,0.984,-6.205,0.6966
+P449A,1,absent/marked reduction,scored in temporary copy (not in ClinVar/our data),0.441,0.794,-7.195,0.7481
+C471Y,1,absent/marked reduction,in our data (ClinVar: Uncertain significance),0.987,0.985,-7.538,0.7656
+R479P,1,no signalling (NANDOR),in our data (ClinVar: Pathogenic),0.945,0.985,-11.78,0.9369
+R484L,1,reduced signalling (NANDOR),in our data (ClinVar: Pathogenic/Likely pathogenic),0.716,0.929,-6.933,0.7343

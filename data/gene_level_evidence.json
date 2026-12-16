@@ -1,0 +1,156 @@
+{
+ "validity": {
+  "ENG": [
+   [
+    "juvenile polyposis syndrome",
+    "Limited",
+    "AD",
+    "Hereditary Cancer Gene Curation Expert Panel",
+    "CGGV:assertion_08c5b377-a2a1-44ac-9b7e-dc2141ee7a04-2022-12-30T180000.000Z"
+   ],
+   [
+    "telangiectasia, hereditary hemorrhagic, type 1",
+    "Definitive",
+    "AD",
+    "Hemostasis/Thrombosis Gene Curation Expert Panel",
+    "CGGV:assertion_d4d13b4a-f97b-45d0-9b82-07bcb6685a0a-2022-12-05T170000.000Z"
+   ]
+  ],
+  "ACVRL1": [
+   [
+    "telangiectasia, hereditary hemorrhagic, type 2",
+    "Definitive",
+    "AD",
+    "Hemostasis/Thrombosis Gene Curation Expert Panel",
+    "CGGV:assertion_fbbb72c5-84a0-4096-8d49-6df506cfee0e-2022-12-05T170000.000Z"
+   ]
+  ],
+  "SMAD4": [
+   [
+    "pulmonary arterial hypertension",
+    "Disputed",
+    "AD",
+    "Pulmonary Hypertension Gene Curation Expert Panel",
+    "CGGV:assertion_12d82f9f-8ab2-4012-a5d5-20de99f23c07-2022-11-21T170000.000Z"
+   ],
+   [
+    "Myhre syndrome",
+    "Definitive",
+    "AD",
+    "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "CGGV:assertion_a5a082cc-c214-4bfa-8cb8-caead239d129-2025-10-29T040000.000Z"
+   ],
+   [
+    "juvenile polyposis/hereditary hemorrhagic telangiectasia syndrome",
+    "Definitive",
+    "AD",
+    "Hemostasis/Thrombosis Gene Curation Expert Panel",
+    "CGGV:assertion_b9b79d0f-4259-49d7-882d-4ca23bb7e8cf-2023-04-18T160000.000Z"
+   ]
+  ],
+  "GDF2": [
+   [
+    "telangiectasia, hereditary hemorrhagic, type 5",
+    "Moderate",
+    "AD",
+    "Hemostasis/Thrombosis Gene Curation Expert Panel",
+    "CGGV:assertion_00608fb7-3483-495a-8f9e-76aabb4b1dc0-2026-09-02T160000.000Z"
+   ],
+   [
+    "pulmonary arterial hypertension",
+    "Definitive",
+    "AD",
+    "Pulmonary Hypertension Gene Curation Expert Panel",
+    "CGGV:assertion_2d2e83fa-0af1-450f-af9c-5c61d4bc3106-2022-05-26T221514.154Z"
+   ]
+  ]
+ },
+ "dosage": {
+  "ENG": [
+   [
+    "ENG",
+    {
+     "code": "3",
+     "label": "Sufficient Evidence"
+    },
+    "telangiectasia, hereditary hemorrhagic, type 1",
+    "HGNC:3349"
+   ]
+  ],
+  "ACVRL1": [
+   [
+    "ACVRL1",
+    {
+     "code": "3",
+     "label": "Sufficient Evidence"
+    },
+    "telangiectasia, hereditary hemorrhagic, type 2",
+    "HGNC:175"
+   ]
+  ],
+  "SMAD4": [
+   [
+    "SMAD4",
+    {
+     "code": "3",
+     "label": "Sufficient Evidence"
+    },
+    "juvenile polyposis/hereditary hemorrhagic telangiectasia syndrome",
+    "HGNC:6770"
+   ]
+  ],
+  "GDF2": [
+   [
+    "GDF2",
+    {
+     "code": "0",
+     "label": "No Evidence"
+    },
+    null,
+    "HGNC:4217"
+   ]
+  ]
+ },
+ "constraint": {
+  "ENG": {
+   "pli": 0.999999105553393,
+   "oe_lof": 0.23937435276459398,
+   "oe_lof_upper": 0.35905068806346785,
+   "oe_lof_lower": 0.1638208301067674,
+   "exp_lof": 71.01846878607824,
+   "obs_lof": 17,
+   "lof_z": 5.437773936784219,
+   "mis_z": 1.7261278995634022
+  },
+  "ACVRL1": {
+   "pli": 0.668329638413148,
+   "oe_lof": 0.38543901127072494,
+   "oe_lof_upper": 0.5600817903694035,
+   "oe_lof_lower": 0.2711953652788923,
+   "exp_lof": 51.88888362406156,
+   "obs_lof": 20,
+   "lof_z": 3.75549063718937,
+   "mis_z": 3.6119210870041303
+  },
+  "SMAD4": {
+   "pli": 0.9999999997937987,
+   "oe_lof": 0.11073294849355057,
+   "oe_lof_upper": 0.20798991549600815,
+   "oe_lof_lower": 0.0629726063635785,
+   "exp_lof": 63.21515046091003,
+   "obs_lof": 7,
+   "lof_z": 5.998011870666491,
+   "mis_z": 6.18222111651675
+  },
+  "GDF2": {
+   "pli": 1.260667185664082e-06,
+   "oe_lof": 1.003677442499998,
+   "oe_lof_upper": 1.5054707079576015,
+   "oe_lof_lower": 0.6868875879592853,
+   "exp_lof": 16.93771253606712,
+   "obs_lof": 17,
+   "lof_z": -0.012839195189024382,
+   "mis_z": 0.6027716686846774
+  }
+ }
+}

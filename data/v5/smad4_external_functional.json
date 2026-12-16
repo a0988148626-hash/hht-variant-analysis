@@ -1,0 +1,81 @@
+{
+ "searched": "2026-12-07: MaveDB API (SMAD4/ENG/ACVRL1/GDF2 -> 0 score sets; BRCA1 control query works), PubMed",
+ "despas_2025": {
+  "pmid": "40835297",
+  "doi": "10.1136/jmg-2025-110797",
+  "assay": "MDA-MB-468 (SMAD4-null) BRE/CAGA luciferase + co-IP",
+  "missense_all_LOF": [
+   "W101C(partial)",
+   "C127F(not expressed)",
+   "D351G",
+   "D351N(very low BRE)",
+   "D351V",
+   "R361C",
+   "R361P",
+   "W524L"
+  ],
+  "benign_tested": 0,
+  "our_scores": {
+   "D351G (ClinVar VUS)": {
+    "v3": 0.8,
+    "v4": 0.94,
+    "M3": 0.96,
+    "M4": 0.95
+   },
+   "D351V": {
+    "v3": 0.93,
+    "M4": 0.99
+   },
+   "R361C": {
+    "v3": 0.92,
+    "M4": 0.99
+   },
+   "W101C": {
+    "M0": 0.93,
+    "M1": 0.99,
+    "M3": 0.99,
+    "M4": 0.97
+   },
+   "C127F": {
+    "M0": 1.0,
+    "M1": 0.99,
+    "M3": 0.99,
+    "M4": 0.99
+   },
+   "D351N": {
+    "M0": 0.5,
+    "M1": 0.79,
+    "M3": 0.83,
+    "M4": 0.81
+   },
+   "R361P": {
+    "M0": 0.93,
+    "M1": 1.0,
+    "M3": 1.0,
+    "M4": 1.0
+   },
+   "W524L": {
+    "M0": 0.85,
+    "M1": 0.96,
+    "M3": 0.98,
+    "M4": 1.0
+   }
+  }
+ },
+ "myhre_label_issue": {
+  "note": "SMAD4 I500V/L/T/M are ClinVar Pathogenic but cause Myhre syndrome (Le Goff 2012 PMID 22158539; Caputo 2012 PMID 22243968), not HHT haploinsufficiency; 4/30 SMAD4 P/LP training/eval positives",
+  "auc_stored_scores_all": {
+   "v3": 0.862,
+   "v4": 0.79,
+   "M3": 0.848,
+   "M4": 0.924
+  },
+  "auc_excluding_codons_496_500": {
+   "v3": 0.879,
+   "v4": 0.83,
+   "M3": 0.896,
+   "M4": 0.951
+  }
+ },
+ "conclusion": "No benign functional labels for SMAD4 exist in public sources found; published assay gives 8 LOF positives only, all scored high (D351N borderline under v3)."
+}

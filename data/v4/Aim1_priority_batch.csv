@@ -1,0 +1,65 @@
+﻿gene,protein_change,variant_id,clin,stars,cv,p_lof_like,p_calibrated,p_lof_like_v3,cons_ref_frac,alt_seen_frac,gnomad_faf95_max,uncertainty,group,tier,tier_v3
+ENG,p.G52R,9-127843159-C-G,Uncertain significance,1,1775025,0.995,0.999,0.998,0.963,0.0,,0.011,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+ENG,p.I220N,9-127825724-GA-AT,Uncertain significance,1,4753267,0.992,0.999,0.992,0.927,0.0,,0.016,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ENG,p.C53S,9-127843155-C-G,Uncertain significance,1,439663,0.991,0.998,0.991,0.985,0.0,,0.019,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ENG,p.C442G,9-127818820-A-C,Uncertain significance,1,5035992,0.987,0.998,0.982,0.991,0.0,,0.026,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ENG,p.C363W,9-127824349-A-C,Uncertain significance,1,618627,0.986,0.997,0.995,0.827,0.0,,0.029,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+ENG,p.A303D,9-127824883-G-T,Uncertain significance,2,1765736,0.981,0.996,0.979,0.964,0.0,,0.037,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ENG,p.G645R,9-127815726-C-T,Uncertain significance,2,4074427,0.5,0.844,0.302,0.978,0.007,6.19e-06,0.999,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ENG,p.V504E,9-127818295-A-T,Uncertain significance,1,913036,0.501,0.845,0.887,0.6,0.0,,0.998,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ENG,p.L354P,9-127824377-A-G,Uncertain significance,1,5035933,0.499,0.844,0.901,0.804,0.0,,0.998,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ENG,p.L96P,9-127829760-A-G,Uncertain significance,1,4709704,0.485,0.836,0.995,0.563,0.0,,0.97,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),A: VUS predicted loss-of-function-like (p>=0.8)
+ENG,p.P318S,9-127824839-G-A,Uncertain significance,1,4870480,0.476,0.831,0.289,0.957,0.009,,0.953,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ENG,p.E63K,9-127843126-C-T,Uncertain significance,1,4836761,0.473,0.83,0.541,0.89,0.0,,0.947,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ENG,p.P522L,9-127818241-G-A,Conflicting classifications of pathogenicity,1,1034426,0.521,0.855,0.495,0.837,0.01,0.0,0.957,Conflicting,"C: conflicting ClinVar classification, most uncertain","C: conflicting ClinVar classification, most uncertain"
+ENG,p.R406C,9-127819956-G-A,Conflicting classifications of pathogenicity,1,1415156,0.525,0.857,0.961,0.474,0.0,1.2399999999999998e-06,0.95,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+ENG,p.C652Y,9-127815704-C-T,Conflicting classifications of pathogenicity,1,810420,0.472,0.829,0.531,0.755,0.0,3.119e-05,0.945,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+ENG,p.F403S,9-127819964-A-G,Conflicting classifications of pathogenicity,1,853374,0.539,0.864,0.927,0.615,0.0,0.0,0.922,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+ACVRL1,p.L405P,12-51916201-T-C,Uncertain significance,1,2498561,0.997,0.989,0.982,1.0,0.0,,0.006,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+ACVRL1,p.V404E,12-51916198-T-A,Uncertain significance,1,2921190,0.995,0.985,0.97,1.0,0.0,,0.01,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+ACVRL1,p.A303P,12-51915359-G-C,Uncertain significance,2,1369820,0.991,0.978,0.957,0.983,0.0,,0.018,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+ACVRL1,p.L313Q,12-51915390-T-A,Uncertain significance,1,4916897,0.99,0.977,0.948,0.992,0.0,,0.019,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ACVRL1,p.L349R,12-51915498-T-G,Uncertain significance,1,439383,0.99,0.976,0.941,0.983,0.0,,0.02,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ACVRL1,p.L257P,12-51914583-T-C,Uncertain significance,2,1678595,0.99,0.976,0.955,0.974,0.0,,0.02,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+ACVRL1,p.I398V,12-51916179-A-G,Uncertain significance,1,2156952,0.502,0.657,0.489,0.899,0.084,0.00010201,0.997,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),B: VUS most uncertain (0.35<=p<=0.65)
+ACVRL1,p.S167P,12-51913744-T-C,Uncertain significance,1,2062847,0.51,0.663,0.071,0.938,0.045,2.8000000000000007e-07,0.979,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ACVRL1,p.R241Q,12-51914535-G-A,Uncertain significance,2,883002,0.511,0.663,0.204,0.974,0.0,5.11e-05,0.978,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ACVRL1,p.T197A,12-51914037-A-G,Uncertain significance,2,2745281,0.489,0.65,0.149,0.982,0.0,,0.977,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ACVRL1,p.N86K,12-51913295-C-G,Uncertain significance,1,3574938,0.514,0.665,0.431,0.709,0.009,0.0,0.973,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ACVRL1,p.P113L,12-51913583-C-T,Uncertain significance,1,1063642,0.484,0.647,0.049,0.918,0.009,1.427e-05,0.969,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ACVRL1,p.E379Q,12-51916122-G-C,Conflicting classifications of pathogenicity,1,1803215,0.532,0.675,0.213,1.0,0.0,,0.937,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+ACVRL1,p.G371S,12-51916098-G-A,Conflicting classifications of pathogenicity,1,1795301,0.554,0.688,0.307,1.0,0.0,,0.892,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+ACVRL1,p.E215K,12-51914456-G-A,Conflicting classifications of pathogenicity,1,1366551,0.446,0.623,0.173,0.974,0.0,2.92e-06,0.891,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+ACVRL1,p.R200W,12-51914046-C-T,Conflicting classifications of pathogenicity,1,429372,0.581,0.704,0.215,0.982,0.0,5.42e-06,0.838,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+SMAD4,p.R531P,18-51078400-G-C,Uncertain significance,1,1775946,1.0,0.999,0.966,0.992,0.0,,0.001,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+SMAD4,p.C324R,18-51065437-T-C,Uncertain significance,2,24819,0.997,0.997,0.998,0.992,0.0,,0.006,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+SMAD4,p.C401R,18-51067080-T-C,Uncertain significance,1,847636,0.996,0.996,0.997,0.992,0.0,,0.008,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+SMAD4,p.R97C,18-51048725-C-T,Uncertain significance,2,520188,0.996,0.996,0.977,0.992,0.0,0.0,0.009,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+SMAD4,p.V399D,18-51067075-T-A,Uncertain significance,1,858313,0.995,0.996,0.976,0.992,0.0,,0.009,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+SMAD4,p.W323C,18-51065436-G-C,Uncertain significance,1,4803025,0.995,0.996,0.978,1.0,0.0,,0.01,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),
+SMAD4,p.D124H,18-51048806-G-C,Uncertain significance,1,2504239,0.499,0.815,0.157,0.984,0.0,,0.997,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+SMAD4,p.G299R,18-51058447-G-A,Uncertain significance,2,1492182,0.502,0.816,0.026,0.976,0.0,0.0,0.996,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+SMAD4,p.D2A,18-51047051-A-C,Uncertain significance,2,2782009,0.497,0.814,0.011,0.991,0.0,,0.995,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+SMAD4,p.P514S,18-51078348-C-T,Uncertain significance,2,3070003,0.504,0.817,0.167,0.992,0.008,0.0,0.992,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+SMAD4,p.S271I,18-51058364-G-T,Uncertain significance,1,1762126,0.495,0.813,0.015,0.953,0.0,,0.989,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+SMAD4,p.D120E,18-51048796-C-G,Uncertain significance,1,1026351,0.494,0.812,0.165,0.992,0.0,,0.988,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+SMAD4,p.Q334H,18-51065469-G-T,Conflicting classifications of pathogenicity,1,419077,0.464,0.798,0.146,1.0,0.0,1.2399999999999998e-06,0.928,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+SMAD4,p.N316S,18-51059908-A-G,Conflicting classifications of pathogenicity,1,135245,0.463,0.798,0.035,0.968,0.0,0.00032189,0.927,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+SMAD4,p.Q224L,18-51058128-A-T,Conflicting classifications of pathogenicity,1,136077,0.544,0.835,0.013,0.975,0.0,1.326e-05,0.911,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+SMAD4,p.V333I,18-51065464-G-A,Conflicting classifications of pathogenicity,1,646287,0.557,0.84,0.209,1.0,0.0,0.0,0.887,Conflicting,"C: conflicting ClinVar classification, most uncertain",
+GDF2,p.C426R,10-47325770-T-C,Uncertain significance,1,4907256,0.994,0.993,0.996,0.994,0.0,,0.011,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+GDF2,p.C356Y,10-47325561-G-A,Uncertain significance,2,3618398,0.989,0.988,0.994,0.988,0.0,2.8000000000000007e-07,0.023,Uncertain significance (VUS),A: VUS predicted loss-of-function-like (p>=0.8),A: VUS predicted loss-of-function-like (p>=0.8)
+GDF2,p.G340S,10-47325512-G-A,Uncertain significance,1,3705623,0.565,0.83,0.264,0.994,0.0,4.29e-06,0.871,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+GDF2,p.E419K,10-47325749-G-A,Uncertain significance,1,651637,0.569,0.831,0.22,0.988,0.006,7.82e-06,0.863,Uncertain significance (VUS),B: VUS most uncertain (0.35<=p<=0.65),
+ENG,p.C549G,9-127818161-A-C,Likely pathogenic,3,995686,0.997,0.999,0.996,1.0,0.0,,0.007,Pathogenic / likely pathogenic,Control: positive (ClinVar P/LP),Control: positive (ClinVar P/LP)
+ENG,p.W149C,9-127826586-C-G,Pathogenic,3,237027,0.99,0.998,0.986,0.956,0.0,,0.019,Pathogenic / likely pathogenic,Control: positive (ClinVar P/LP),
+ENG,p.V483I,9-127818359-C-T,Likely benign,3,414304,0.0,0.0,0.046,0.043,0.482,0.0006970200000000001,0.0,Benign / likely benign,Control: negative (ClinVar B/LB),Control: negative (ClinVar B/LB)
+ENG,p.V588I,9-127816033-C-T,Likely benign,3,237024,0.0,0.002,0.003,0.493,0.007,0.00014447,0.001,Benign / likely benign,Control: negative (ClinVar B/LB),Control: negative (ClinVar B/LB)
+ACVRL1,p.C51G,12-51913188-T-G,Likely pathogenic,3,1381345,0.995,0.986,0.99,0.991,0.0,,0.009,Pathogenic / likely pathogenic,Control: positive (ClinVar P/LP),Control: positive (ClinVar P/LP)
+ACVRL1,p.S333I,12-51915450-G-T,Pathogenic,3,212802,0.991,0.977,0.956,0.992,0.0,,0.018,Pathogenic / likely pathogenic,Control: positive (ClinVar P/LP),
+ACVRL1,p.P30S,12-51913125-C-T,Likely benign,3,161202,0.035,0.174,0.062,0.702,0.128,0.00046236000000000015,0.07,Benign / likely benign,Control: negative (ClinVar B/LB),Control: negative (ClinVar B/LB)
+ACVRL1,p.L162F,12-51913729-C-T,Likely benign,3,197093,0.095,0.3,0.01,0.891,0.036,0.0023247000000000007,0.191,Benign / likely benign,Control: negative (ClinVar B/LB),Control: negative (ClinVar B/LB)
+SMAD4,p.W524C,18-51078380-G-T,Likely pathogenic,2,2147050,0.996,0.996,0.985,0.992,0.0,,0.008,Pathogenic / likely pathogenic,Control: positive (ClinVar P/LP),
+SMAD4,p.C499R,18-51078303-T-C,Pathogenic/Likely pathogenic,2,405495,0.995,0.996,0.997,1.0,0.0,,0.009,Pathogenic / likely pathogenic,Control: positive (ClinVar P/LP),Control: positive (ClinVar P/LP)
+SMAD4,p.Q249H,18-51058204-G-C,Likely benign,2,761576,0.074,0.397,0.002,0.975,0.0,0.0002238199999999998,0.148,Benign / likely benign,Control: negative (ClinVar B/LB),Control: negative (ClinVar B/LB)
+SMAD4,p.I525V,18-51078381-A-G,Benign/Likely benign,2,41788,0.754,0.911,0.517,0.992,0.008,0.00128969,0.492,Benign / likely benign,Control: negative (ClinVar B/LB),
