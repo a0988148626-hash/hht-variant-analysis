@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: "Pan"
     given-names: "Ryan"
-version: "1.0.4"
+version: "1.0.5"
 date-released: "2026-12-16"
 doi: "10.5281/zenodo.25297123"
 license: MIT
