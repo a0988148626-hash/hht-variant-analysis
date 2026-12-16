@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "HHT missense variant prioritisation (ENG, ACVRL1, SMAD4, GDF2)"
+type: software
+authors:
+  - family-names: "Pan"
+    given-names: "Ryan"
+version: "1.0.0"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25297124"
+license: MIT
+repository-code: "https://github.com/a0988148626-hash/hht-variant-analysis"
+abstract: "Structure-, conservation- and language-model-based prioritisation of missense variants in the hereditary hemorrhagic telangiectasia genes ENG, ACVRL1, SMAD4 and GDF2 for functional testing. Research use only; not medical advice."
+keywords:
+  - hereditary hemorrhagic telangiectasia
+  - variants of uncertain significance
+  - ESM-2
