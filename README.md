@@ -53,7 +53,7 @@ REVEL scores (Ioannidis et al. 2016) were used in the original analysis, but thi
 
 - The A-tier rule "REVEL not contradicting" and the REVEL-based disagreement values in the shipped tables cannot be recomputed from this repository alone; they are kept as originally derived.
 - To regenerate everything, run `fetch_predictors_orthologs.py`, which downloads REVEL for the variants from public sources under their terms, and then the pipeline below.
-- The interactive 3D viewer `viewers/HHT_missense_3D_viewer_v4_public.html` is a copy with the REVEL values removed from the tooltips. Open it in a browser with WebGL; rotate by dragging, zoom with the wheel. `build_viewer_v4.py` rebuilds the full version (with REVEL) after you fetch REVEL yourself.
+- The interactive 3D viewer `viewers/HHT_missense_3D_viewer_v4_public.html` is a copy with the REVEL values removed from the tooltips. It is bilingual (English / Traditional Chinese): the language follows the browser setting, the button at the top left switches it, and `?lang=zh` or `?lang=en` in the address forces one. `scripts/make_bilingual_viewer.py` adds the toggle to a single-language viewer. Open it in a browser with WebGL; rotate by dragging, zoom with the wheel. `build_viewer_v4.py` rebuilds the full version (with REVEL) after you fetch REVEL yourself.
 
 ## Pipeline order
 
