@@ -1,0 +1,4 @@
+﻿gene,variant_id,clin,stars,our_major_consequence,vep_aa,vep_pos,vep_consequence
+ENG,9-127825835-C-T,Uncertain significance,1,start_lost,M/I,183,missense_variant
+ENG,9-127825837-T-C,Uncertain significance,1,start_lost,M/V,183,missense_variant
+ACVRL1,12-51913180-GGGCC-AGCCT,Pathogenic,0,missense_variant,GA/EP,48,missense_variant

@@ -1,0 +1,12 @@
+{
+ "clinvar_records_checked": 3489,
+ "vep_missense_on_our_transcript_but_not_in_our_set": 3,
+ "by_gene": {
+  "ENG": 2,
+  "ACVRL1": 1
+ },
+ "by_clinvar_class": {
+  "Uncertain significance": 2,
+  "Pathogenic": 1
+ }
+}

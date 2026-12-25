@@ -40,11 +40,14 @@ data/           inputs and outputs (JSON/CSV)
   consensus/    final Aim 1 list (ESM-2 swaps included)
   esm2/         ESM-2 log-probabilities, per-variant scores, evaluation
   functional_benchmark/  comparison with the published ACVRL1 functional study
+  vep_crosscheck/        cross-check of our residue mapping against Ensembl VEP
+  sensitivity_stars/     leave-one-gene-out AUC with ClinVar labels restricted to 2+ review stars
+  refresh_2026-12-09/    ClinVar records after the 2026-12-09 refresh (input to the VEP reverse check)
 structures/     AlphaFold models and RCSB PDB entries
 hic/            HUVEC Hi-C API caches and per-gene context tables
 figures/        PNG figures
 viewers/        standalone interactive 3D viewer (3Dmol.js, REVEL removed)
-manuscript/     Chinese manuscript (docx)
+manuscript/     English and Chinese manuscripts (docx; English PDF), submission checklist
 ```
 
 ## REVEL scores are not redistributed
@@ -65,6 +68,7 @@ REVEL scores (Ioannidis et al. 2016) were used in the original analysis, but thi
 6. `aim1_consensus.py`, `add_external_candidates.py`: final priority list.
 7. `functional_benchmark_acvrl1.py`, `nonmissense_triage.py`: external functional check and truncating/splice triage.
 8. `run_refresh.py`: ClinVar refresh check on a temporary copy.
+9. `vep_crosscheck.py`: compares our mapping with Ensembl VEP (REST; sends only public variant coordinates). `sensitivity_stars.py`: repeats the leave-one-gene-out evaluation with ClinVar labels restricted to 2+ review stars (the unrestricted run reproduces the published AUCs).
 
 Scripts take the project root as an argument, so keep the folder layout as is. Always run Python with `-I`. Requirements: Python 3.11+ and `requirements.txt` (ESM-2 also needs `torch` and `transformers`; versions are not pinned and were not tested on a clean environment).
 
@@ -77,7 +81,8 @@ Scripts take the project root as an argument, so keep the folder layout as is. A
 ## Limitations
 
 - ClinVar labels have submission bias; benign labels are scarce (ACVRL1 19, SMAD4 5); GDF2 has only 4 pathogenic labels.
-- Models are uncalibrated and trained on ClinVar classifications, so there is circularity risk.
+- Models are uncalibrated and trained on ClinVar classifications, so there is circularity risk. Restricting labels to 2+ review stars left ENG unchanged (AUC 0.91-0.92) but left too few benign labels in the other genes (ACVRL1 9, SMAD4 3) to be informative.
+- Two ENG VUS (p.Met183Ile, p.Met183Val) were missed because their ClinVar records were attached to a non-canonical transcript (found by the VEP cross-check).
 - The 14 variants swapped in by ESM-2 have not had a lab-feasibility review.
 - The truncating/splice triage is rule-based; it uses no splice predictor or RNA data.
 

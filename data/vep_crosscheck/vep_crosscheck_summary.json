@@ -1,0 +1,26 @@
+{
+ "n": 2526,
+ "ensembl_releases": [
+  116
+ ],
+ "by_status": {
+  "match": 2526
+ },
+ "by_gene_status": {
+  "ENG": {
+   "match": 794
+  },
+  "ACVRL1": {
+   "match": 536
+  },
+  "SMAD4": {
+   "match": 1037
+  },
+  "GDF2": {
+   "match": 159
+  }
+ },
+ "mnv_status": {
+  "match": 23
+ }
+}
